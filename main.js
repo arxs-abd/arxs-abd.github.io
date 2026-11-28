@@ -42,6 +42,24 @@ const projectsData = [
         demoLink: "https://drive.google.com/drive/folders/1snwj3BlAoLJZMpG-69dww0qcLnMk_REL"
     },
     {
+        title: "Share",
+        description: "A website to chat and share file together without login",
+        tags: ["Node.js", "Express", "PostgreSQL"],
+        demoLink: "https://app.noparkeemart.my.id/share"
+    },
+    {
+        title: "Arxs Lock",
+        description: "A verification are you a bot or not using puzzle or mini games",
+        tags: ["Node.js", "Express", "PostgreSQL"],
+        demoLink: "https://app.noparkeemart.my.id/arxslock"
+    },
+    {
+        title: "Emoney",
+        description: "An app that can transaction full offline using NFC on a phone (Android)",
+        tags: ["Node.js", "Express", "PostgreSQL", "React Native"],
+        demoLink: "https://drive.google.com/drive/u/1/folders/1QYa7Q9nsQltvOSrqQdidULa15RuiC9tx"
+    },
+    {
         title: "Minesweeper",
         description: "A website for playing Minesweeper game",
         category: "game",
